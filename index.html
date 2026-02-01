@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+</head>
+<body>
+  <div class="header">
+    <h1>Good Morning</h1>
+    <div class="header-controls">
+      <div class="dropdown">
+        Daily<i class="fas fa-chevron-down"></i>
+      </div>
+      <div class="date-picker">
+        <i class="fas fa-calendar"></i>
+        27 december 2025
+      </div>
+      <div class="export-btn">
+        <i class="fas fa-download"></i>
+        Export
+      </div>
+    </div>
+  </div>
+
+  <div class="main-content">
+    <div class="dashboard-grid">
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">monthly Income</h3>
+          <button class="card-menu"><i class="fas fa-ellipsis-h"></i></button>
+        </div>
+        <div class="amount income-amount">$2,645.00</div>
+        <div class="change">
+          <i class="fas fa-arrow-up"></i>
+          12% vs last month
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Monthly expences</h3>
+          <button class="card-menu"><i class="fas fa-ellipsis-h"></i></button>
+        </div>
+        <div class="amount expense-amount">$1,895.07</div>
+        <div class="change">
+          <i class="fas fa-arrow-up"></i>
+          12% vs last month
+        </div>
+      </div>
+            <div class="card my-card">
+        <div class="card-header">
+          <h3 class="card-title">My Card</h3>
+          <button class="card-menu" style="color: rgba(255, 255, 255, 1);"><i class="fas fa-ellipsis-h"></i></button>
+        </div>
+        <div style="font-size: 0.75rem; opacity: 0.8; margin-bottom: 1rem;">Linked to your Primary Wallet</div>
+        <div class="card-chip">
+
+        </div>
+        <div class="card-number">+91 7676654332</div>
+        <div class="card-holder">Coder</div>
+
+        <div class="card-logo">
+          <div class="card-logo-circle logo-red"></div>
+          <div class="card-logo-circle logo-orange"></div>
+        </div>
+
+        <div class="spending-section">
+          <div style="margin-bottom: 0.5rem; font-size: 0.875rem; opacity: 0.9rem;">Spending Limit</div>
+          <div class="spending-limit">$4,645.00</div>
+          <div class="spending-used"> used from $12,645.80</div>
+          <div class="progress-bar">
+            <div class="progress-fill"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="chart-section">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">Overview</h2>
+          <div style="display: flex;gap: 1rem;">
+            <div class="dropdown">Yearly <i class="fas fa-chevron-down"></i></div>
+            <button class="filter-btn">
+              <i class="fs fa-filter"></i>
+              Filter
+            </button>
+          </div>
+        </div>
+        <div class="chart-container">
+          <div class="chart-bar" style="height: 120px;"></div>
+          <div class="chart-bar" style="height: 80px;"></div>
+          <div class="chart-bar active" style="height:200px;">
+            <div style="position:absolute;top: -30px; left: 50%; transform: translate(-50%); background: white; padding: 0.25rem 0.5rem; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); font-size: 0.75rem ;">
+              <div style="font-weight: 600;">April 2025</div>
+              <div style="color: #10b981;">Income:$894</div>
+              <div style="color: #ea580e;">Expences: $205</div>
+            </div>
+            <div class="chart-bar-income" style="height: 120px;"></div>
+            <div class="chart-bar-expense" style="height: 80px;"></div>
+            
+          </div>
+          <div class="chart-bar" style="height: 150px;"></div>
+          <div class="chart-bar" style="height: 120px;"></div>
+          <div class="chart-bar" style="height: 90px;"></div>
+          <div class="chart-bar" style="height: 130px;"></div>
+          <div class="chart-bar" style="height: 100px;"></div>
+          <div class="chart-bar" style="height: 80px;"></div>
+          <div class="chart-bar" style="height: 140px;"></div>
+          <div class="chart-bar" style="height: 95px;"></div>
+
+        </div>
+
+        <div class="chart-labels">
+          <span>Feb</span>
+          <span>March</span>
+          <span>April</span>
+          <span>May</span>
+          <span>June</span>
+          <span>July</span>
+          <span>August</span>
+          <span>Sep</span>
+          <span>Oct</span>
+          <span>Nov</span>
+          <span>Dec</span>
+          <span>Jan</span>
+          
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">All Expences</h3>
+              <button class="card-menu" style="color: rgba(255, 34, 98, 1);"><i class="fas fa-ellipsis-h"></i></button>
+        </div>
+        <div style="font-size: 0.75rem; color: #6b7280; margin-bottom: 1rem;"> Spending breakdown by category</div>
+        <div class="expenses-breakdown">
+          <div class="total-expenses">$24,634.00</div>
+
+          <div class="period-tabs">
+          <span class="period-tab">Daily</span>
+          <span class="period-tab">Weekly</span>
+          <span class="period-tab active">Monthly</span>
+        </div>
+
+        <div class="period-amounts">
+          <span>Daily</span>
+          <span>Weekly</span>
+          <span>Monthly</span>
+        </div>
+
+        <div class="period-values">
+          <span>$5,435.00</span>
+          <span>$70,098.90</span>
+          <span>$90,7866.00</span>
+        </div>
+
+        <div class="color-bar"></div>
+        <div class="expense-categories">
+          <ul class="expense-categories">
+            <li class="expense-category">
+            <div class="category-info">
+              <div class="category-dot dot-food"></div>
+              <span>Food & Health</span>
+            </div>
+            <span>
+              863
+            </span>
+
+          </li>
+            <li class="expense-category">
+            <div class="category-info">
+              <div class="category-dot dot-shopping"></div>
+              <span>shopping</span>
+            </div>
+            <span>
+              247
+            </span>
+
+          </li>
+            <li class="expense-category">
+            <div class="category-info">
+              <div class="category-dot dot-investment"></div>
+              <span>investment</span>
+            </div>
+            <span>
+              1835
+            </span>
+
+          </li>
+            <li class="expense-category">
+            <div class="category-info">
+              <div class="category-dot dot-entertainment"></div>
+              <span>entertainment</span>
+            </div>
+            <span>
+              1657
+            </span>
+          </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="card transactions-section">
+    <div class="card-header">
+      <h3 class="card-title">Recent Transaction</h3>
+      <div class="filters">
+        <button class="filter-btn">
+          <i class="fas fa-sort"></i>
+          Short
+        </button>
+        <button class="filter-btn">
+          <i class="fas fa-filter"></i>
+          Filter
+        </button>
+      </div>
+    </div>
+    <table class="transactions-table">
+      <thead>
+        <tr>
+          <th> Date<i class="fas fa-sort"></i></th>
+          <th> Category<i class="fas fa-sort"></i></th>
+          <th> Amount<i class="fas fa-sort"></i></th>
+          <th> Status</th>
+          <th> Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>29 DEC 2025</td>
+          <td> Subcription</td>
+          <td>$440.00</td>
+          <td><span class="status-success">Success</span></td>
+          <td><button class="action-btn">
+            <i class="fas fa-ellipsis-h"></i>
+          </button></td>
+        </tr>
+        <tr>
+          <td>25 DEC 2025</td>
+          <td> Subcription</td>
+          <td>$440.00</td>
+          <td><span class="status-success">Success</span></td>
+          <td><button class="action-btn">
+            <i class="fas fa-ellipsis-h"></i>
+          </button></td>
+        </tr>
+        <tr>
+          <td>26 DEC 2025</td>
+          <td> Subcription</td>
+          <td>$440.00</td>
+          <td><span class="status-success">Success</span></td>
+          <td><button class="action-btn">
+            <i class="fas fa-ellipsis-h"></i>
+          </button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  </div>
+  <!-- income and epense button here -->
+   <div class="add-button">
+    <button class="fab fab-income" onclick="openIncomeModal()" title="Add Income">
+      <i class="fas fa-plus"></i>
+    </button>
+    <button class="fab fab-expense" onclick="openExpenseModal()" title="Add Expense">
+      <i class="fas fa-minus"></i>
+    </button>
+   </div>
+   <!-- Income modal -->
+    <div id="incomeModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title">Add Income</h2>
+          <button class="close-btn" onclick="closeModal('incomeModal')&times;"></button>
+        </div>
+
+        <div class="modal-body">
+          <form  id="incomeForm" autocomplete="off">
+            <div class="form-group">
+              <label class="form-label">Amount</label>
+              <input type="number" class="form-input" id="incomeAmount" placeholder="Enter your  amount" required>
+              </div>
+              <div class="form-group">
+                <label class="form=label">Category</label>
+                <select class="form-select" id="incomeCategory" required>
+                  <option value="">Select Category</option>
+                  <option value="salary">Salary</option>
+                  <option value="freelance">Freelance</option>
+                  <option value="business">Bussiness</option>
+                  <option value="investment">Investment</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+          
+              <div class="form-group">
+              <label class="form-label">Description</label>
+              <input type="text" class="form-input" id="incomeDescription" placeholder="Enter Description" required>
+              </div>
+              <div class="form-group">
+              <label class="form-label">Date</label>
+              <input type="date" class="form-input" id="incomeDate" required>
+              </div>
+            </form> 
+          </div>
+
+
+        <div class="modal-footer">
+          <button class="btn btn-secondary" onclick="closeModal('incomeModal')">Cancel</button>
+          <button class="btn btn-primary" onclick="addIncome()">Add Income</button>
+        </div>
+      </div>
+    </div>
+<!-- incomdel 2 -->
+    <div id="expenseModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title">Add Expense</h2>
+          <button class="close-btn" onclick="closeModal('expenseModal')&times;"></button>
+        </div>
+
+        <div class="modal-body">
+          <form  id="expenseForm" autocomplete="off">
+            <div class="form-group">
+              <label class="form-label">Amount</label>
+              <input type="number" class="form-input" id="expenseAmount" placeholder="Enter your  amount" required>
+              </div>
+              <div class="form-group">
+                <label class="form=label">Category</label>
+                <select class="form-select" id="expenseCategory" required>
+                  <option value="">Select Category</option>
+                  <option value="food">Food</option>
+                  <option value="entertainment">Entertainment</option>
+                  <option value="shopping">Shopping</option>
+                  <option value="investment">Investment</option>
+                  <option value="transport">Transport</option>
+                  <option value="utilities">Utilities</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+          
+              <div class="form-group">
+              <label class="form-label">Description</label>
+              <input type="text" class="form-input" id="expenseDescription" placeholder="Enter Description" required>
+              </div>
+              <div class="form-group">
+              <label class="form-label">Date</label>
+              <input type="date" class="form-input" id="expenseDate" required>
+              </div>
+
+            
+          </form>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" onclick="closeModal('expenseModal')">Cancel</button>
+          <button class="btn btn-primary" onclick="addExpense()">Add Expense</button>
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+
+  <script src="script.js"></script>
+  </body>
+
+</html>
